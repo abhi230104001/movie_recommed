@@ -44,7 +44,7 @@ Follow these steps to set up and run the application:
 
 1. **Clone the Repository:** 
     ```bash
-    git clone https://github.com/AnupamMittal-21/Movie-Recommender-System.git
+    [git clone (https://github.com/abhi230104001/movie_recommed)]
     ```
 
 2. **Create a Virtual Environment:** 
